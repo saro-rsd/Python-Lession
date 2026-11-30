@@ -147,13 +147,38 @@
 
 #if else
 
-age = int(input("Enter your age ? "))
+# age = int(input("Enter your age ? "))
 
-if age> 100:
-    print("You are too old to sign up")
-elif age < 0:
-    print("You haven't been born yet")
-elif age>=18:
-    print("You are now signed up!")
-else:
-    print("You must be 18+ to sign up")
+# if age> 100:
+#     print("You are too old to sign up")
+# elif age < 0:
+#     print("You haven't been born yet")
+# elif age>=18:
+#     print("You are now signed up!")
+# else:
+#     print("You must be 18+ to sign up")
+
+
+#logical operators -> or , and , not
+
+temp = 25
+is_sunny = False
+
+
+if temp>=25 or is_sunny:
+    print("Good weather")
+else :
+    print("Not good weather")
+
+
+if temp>=25 and not is_sunny:
+    print("Good weather")
+else :
+    print("Not good weather")
+
+
+
+if temp>=25 or not is_sunny:
+    print("Good weather")
+else :
+    print("Not good weather")
