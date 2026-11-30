@@ -1,34 +1,69 @@
-#Variables
+# #Variables
 
-#String
-first_name = "Sarosha"
-food = "pizza"
-email = "Saro123@fake.com"
+# #String
+# first_name = "Sarosha"
+# food = "pizza"
+# email = "Saro123@fake.com"
 
-# print(f"Hello {first_name} and your favourite food is {food}. lets communicate with {email} ")
+# # print(f"Hello {first_name} and your favourite food is {food}. lets communicate with {email} ")
 
-#Integer 
-age = 21
-numOfStudent = 50
+# #Integer 
+# age = 21
+# numOfStudent = 50
 
-# print(f"There are {numOfStudent} students age of {age}")
-
-
-#Float
-price = 10.99
-gpa = 3.2 
-
-# print(f"Your gpa is {gpa} and its price is Rs.{price}")
+# # print(f"There are {numOfStudent} students age of {age}")
 
 
-#Boolean
+# #Float
+# price = 10.99
+# gpa = 3.2 
 
-is_Student = False
-
-# if is_Student:
-#     print("You are a student")
-# else:
-#      print("You are not a student")
+# # print(f"Your gpa is {gpa} and its price is Rs.{price}")
 
 
+# #Boolean
+
+# is_Student = False
+
+# # if is_Student:
+# #     print("You are a student")
+# # else:
+# #      print("You are not a student")
+
+
+
+
+#Typecasting
+
+# name = "Sarosha Rashmika"
+# age = 21
+# gpa = 3.4
+# is_Student = True
+
+# # print(type(age)) -> <class 'int'>
+# age = float(age)
+# # print(age) -> 21.0
+# # print(type(age)) -> <class 'float'>
+
+# # name = bool(name)
+# # print(name) -> True
+
+# name = ""
+# name = bool(name)
+# # print(name) -> False (empty string)
+
+
+
+#input()
+
+# name = input("What is your name ?")
+# # print(f"Hello {name}!")
+
+# age = input("How old are you ?")
+
+# # age = age+ -> Error - age is string then it cant increament
+
+# age = int(age)
+# age = age+1
+# print(f"Your age is {age}")
 
