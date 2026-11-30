@@ -189,10 +189,34 @@
 
 # print(X if condition else Y)
 
-print("Positive" if 18>0 else "Negative")
-print("Positive" if -5>0 else "Negative")
+# print("Positive" if 18>0 else "Negative")
+# print("Positive" if -5>0 else "Negative")
 
-user_role = "admin"
+# user_role = "admin"
 
-accessLevel = "Full Access" if user_role == "admin" else "Limited Access"
-print(accessLevel)
+# accessLevel = "Full Access" if user_role == "admin" else "Limited Access"
+# print(accessLevel)
+
+
+
+
+#String functions
+
+name = input("Enter your name : ")
+
+# result = len(name) -> give int result how many characters in name with spaces
+result = name.find(" ") -> find spaces in the name
+result = name.find("a") -> find a characters in the name
+result = name.rfind("a") -> location of character 'a'  (name characters locate 0 - name length)
+result = name.capitalize() -> capitalize first character (even there was tow words)
+result = name.upper() -> full name capitalize
+result = name.lower() -> full name lowercase
+result = name.isdigit() -> name has any digits
+result = name.isalpha() -> name has any alpha characters (A-Z) - if there was any spaces or digits output is 'False'
+
+phone_number = input("Enter your phone number : ")
+
+result = phone_number.count("-") -> output how many '-' are there
+result = phone_number.replace("-" , "#") -> output replace '-' to '#'
+
+print(result)
