@@ -91,14 +91,55 @@
 #word game where you crate a story 
 #bby filling in blanks with random words
 
-adjective1 =  input("Enter an adjective (description) : ")
-noun1 = input ("Enter a noun (person, place , thing) :")
-adjective2 = input ("Enter an adjective (description) :")
-verb1 = input("Enter a verb ending with 'ing' ")
-adjective3 = input ("Enter an adjective (description) :")
+# adjective1 =  input("Enter an adjective (description) : ")
+# noun1 = input ("Enter a noun (person, place , thing) :")
+# adjective2 = input ("Enter an adjective (description) :")
+# verb1 = input("Enter a verb ending with 'ing' ")
+# adjective3 = input ("Enter an adjective (description) :")
 
 
-print(f"Today I went to a {adjective1} zoo. ")
-print(f"In an exhibit, I saw a {noun1}")
-print(f"{noun1} was {adjective2} and {verb1}")
-print(f"I was {adjective3}")
+# print(f"Today I went to a {adjective1} zoo. ")
+# print(f"In an exhibit, I saw a {noun1}")
+# print(f"{noun1} was {adjective2} and {verb1}")
+# print(f"I was {adjective3}")
+
+
+
+#Aurithmetic Operators
+
+# friends = 3
+
+# friends = friends + 1 -> 1
+# friends +=  1 -> 1
+# friends = friends - 1 -> -1
+# friends -=  1 -> -1
+# friends = friends * 3 -> 0
+# friends *=  1 -> 0
+# friends = friends / 2 -> 0
+# friends /=  1 -> 0
+# friends = friends ** 2 ->  (0 * 0) 
+# friends **=  2
+# friends = friends % 2 -> 0 (moduler)
+# friends %=  1 -> 0
+
+# print(friends)
+
+
+
+#Math functions 
+
+# round() -> round number
+# abs() -> absolute value from 0 to number
+# pow() -> 4*4*4
+# max() -> maximum value
+# min() -> minimum value
+
+
+# import math -> import special maths parts
+
+# print(math.pi)
+# print(math.e)
+
+# math.sqrt() -> squreroot function
+# math.ceil(9.1) -> rounded up (10)
+# math.floor(9.9) -> rounded down (9)
