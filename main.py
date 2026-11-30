@@ -135,7 +135,7 @@
 # min() -> minimum value
 
 
-# import math -> import special maths parts
+# import math -> import math class that have special maths functions
 
 # print(math.pi)
 # print(math.e)
@@ -143,3 +143,17 @@
 # math.sqrt() -> squreroot function
 # math.ceil(9.1) -> rounded up (10)
 # math.floor(9.9) -> rounded down (9)
+
+
+#if else
+
+age = int(input("Enter your age ? "))
+
+if age> 100:
+    print("You are too old to sign up")
+elif age < 0:
+    print("You haven't been born yet")
+elif age>=18:
+    print("You are now signed up!")
+else:
+    print("You must be 18+ to sign up")
