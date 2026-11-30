@@ -357,8 +357,45 @@
 
 #nested loop (outer , inner)
 
-for x in range (3):
-    for y in range (1 , 10):
-        print(y, end="")
-    print()
+# for x in range (3):
+#     for y in range (1 , 10):
+#         print(y, end="")
+#     print()
+
+
+
+#collection List[] , Set{} , Tple()
+
+# fruits = ["apple", "grapes", "mangoe", "pineapple", "orange"]
+# print(fruits)
+# print(fruits[1])
+# print(len(fruits))
+# print("coconut" in fruits)
+# fruits.append("coconut")
+# print(fruits)
+# fruits.remove("mangoe")
+# print(fruits)
+# fruits.insert(0 , "banana")
+# print(fruits)
+# fruits.sort()
+# print(fruits)
+# fruits.reverse()
+# print(fruits)
+# fruits.clear()
+# print(fruits)
+# print(fruits.index("apple"))
+
+# fruits = {"apple", "grapes", "mangoe", "pineapple", "orange"} #-> unordered and immutable  but add remove ok , not dupplicates
+
+# print(fruits)
+# # fruits.append("banana") -> cannot
+# print(len(fruits))
+# print("pineapple" in fruits)
+# fruits.add("banana")
+# print(fruits)
+# fruits.clear()
+# print(fruits)
+
+# fruits = ("apple", "grapes", "mangoe", "pineapple", "orange") #-> orderd and unchangeble. duplicates ok. faster
+
 
