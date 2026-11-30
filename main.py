@@ -67,3 +67,20 @@
 # age = age+1
 # print(f"Your age is {age}")
 
+
+#Exercises
+
+# length = float(input("enter length : "))
+# width = float(input("enter width : "))
+
+# area = length*width
+# print(int(area))
+
+
+# item = input("What item would you like to buy ? ")
+# price = float(input("What is the price ? "))
+# quantity = int(input("How many would you like to buy ? "))
+# total = quantity*price
+
+# print(f"You bought {quantity} of {item} /s ")
+# print(f"You have to pay Rs {total}")
