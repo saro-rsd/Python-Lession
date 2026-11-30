@@ -161,24 +161,38 @@
 
 #logical operators -> or , and , not
 
-temp = 25
-is_sunny = False
+# temp = 25
+# is_sunny = False
 
 
-if temp>=25 or is_sunny:
-    print("Good weather")
-else :
-    print("Not good weather")
+# if temp>=25 or is_sunny:
+#     print("Good weather")
+# else :
+#     print("Not good weather")
 
 
-if temp>=25 and not is_sunny:
-    print("Good weather")
-else :
-    print("Not good weather")
+# if temp>=25 and not is_sunny:
+#     print("Good weather")
+# else :
+#     print("Not good weather")
 
 
 
-if temp>=25 or not is_sunny:
-    print("Good weather")
-else :
-    print("Not good weather")
+# if temp>=25 or not is_sunny:
+#     print("Good weather")
+# else :
+#     print("Not good weather")
+
+
+
+#Condition expression -> ternary operators
+
+# print(X if condition else Y)
+
+print("Positive" if 18>0 else "Negative")
+print("Positive" if -5>0 else "Negative")
+
+user_role = "admin"
+
+accessLevel = "Full Access" if user_role == "admin" else "Limited Access"
+print(accessLevel)
