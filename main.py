@@ -202,21 +202,46 @@
 
 #String functions
 
-name = input("Enter your name : ")
+# name = input("Enter your name : ")
 
-# result = len(name) -> give int result how many characters in name with spaces
-result = name.find(" ") -> find spaces in the name
-result = name.find("a") -> find a characters in the name
-result = name.rfind("a") -> location of character 'a'  (name characters locate 0 - name length)
-result = name.capitalize() -> capitalize first character (even there was tow words)
-result = name.upper() -> full name capitalize
-result = name.lower() -> full name lowercase
-result = name.isdigit() -> name has any digits
-result = name.isalpha() -> name has any alpha characters (A-Z) - if there was any spaces or digits output is 'False'
+# # result = len(name) -> give int result how many characters in name with spaces
+# result = name.find(" ") -> find spaces in the name
+# result = name.find("a") -> find a characters in the name
+# result = name.rfind("a") -> location of character 'a'  (name characters locate 0 - name length)
+# result = name.capitalize() -> capitalize first character (even there was tow words)
+# result = name.upper() -> full name capitalize
+# result = name.lower() -> full name lowercase
+# result = name.isdigit() -> name has any digits
+# result = name.isalpha() -> name has any alpha characters (A-Z) - if there was any spaces or digits output is 'False'
 
-phone_number = input("Enter your phone number : ")
+# phone_number = input("Enter your phone number : ")
 
-result = phone_number.count("-") -> output how many '-' are there
-result = phone_number.replace("-" , "#") -> output replace '-' to '#'
+# result = phone_number.count("-") -> output how many '-' are there
+# result = phone_number.replace("-" , "#") -> output replace '-' to '#'
 
-print(result)
+# print(result)
+
+
+
+
+
+#indexing
+
+creadit_number = 123-456-789
+
+[start : end : step]
+
+get by index, 
+        creadit_number[0] - first character (1) <- 0 index
+        creadit_number[:4] - 4 character (4) <- 4 index
+        creadit_number[5:9] - 5th to 9th characters (56-78) <- 5 index to 9 index
+        creadit_number[5:] - 5th to end characters (56-789) <- 5 index to end point
+        creadit_number[-1] - last index (9) <- -1 index - last index
+        creadit_number[-3] - last three index (7) <- -3 index - last to begin third index
+        creadit_number[::3] - third by third characters (1-68) <- 0 , - , 6 , 9 indexes
+
+
+
+
+        
+
