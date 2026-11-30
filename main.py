@@ -244,20 +244,31 @@
 
 
 
-#format specifies {value : flags}
+# #format specifies {value : flags}
 
-price1 = 3.14159
-price2 = -987.65
-price3 = 12.34
+# price1 = 3.14159
+# price2 = -987.65
+# price3 = 12.34
 
-# flags mean -> format specifies
+# # flags mean -> format specifies
 
-print(f"price 1 is {price1:.2f}")  # -> 3.14 //. need to begin if we specify type 2 mean rounded to 2 decimal places , f mean floating point 
-print(f"price 2 is {price2:.3f}") # -> -987.650 // add 0 to third decimal place
-print(f"price 3 is {price3:10}") # ->     12.34 // there are 10 characters since begin (add spaces to begin)
-print(f"price 3 is {price3:010}") # -> 0000012.34 // add 0 to begin and there are 10 characters
-print(f"price 3 is {price3:<10}") # -> 12.34     // spaces after number
-print(f"price 3 is {price3:>10}") # ->     12.34 // spaces before number
-print(f"price 3 is {price3:^10}") # ->  12.34   //center number
-print(f"price 3 is {price3:+}") # -> +12.34 (if it negative number -> it shows as negative -12.34)
-print(f"price 2 is {price3:,}") # -> 9,872,548,214.23
+# print(f"price 1 is {price1:.2f}")  # -> 3.14 //. need to begin if we specify type 2 mean rounded to 2 decimal places , f mean floating point 
+# print(f"price 2 is {price2:.3f}") # -> -987.650 // add 0 to third decimal place
+# print(f"price 3 is {price3:10}") # ->     12.34 // there are 10 characters since begin (add spaces to begin)
+# print(f"price 3 is {price3:010}") # -> 0000012.34 // add 0 to begin and there are 10 characters
+# print(f"price 3 is {price3:<10}") # -> 12.34     // spaces after number
+# print(f"price 3 is {price3:>10}") # ->     12.34 // spaces before number
+# print(f"price 3 is {price3:^10}") # ->  12.34   //center number
+# print(f"price 3 is {price3:+}") # -> +12.34 (if it negative number -> it shows as negative -12.34)
+# print(f"price 2 is {price3:,}") # -> 9,872,548,214.23
+
+
+#While loop
+
+name = input("Enter your name : ")
+
+while name == "":
+    print("Name can not be empty")
+    name = input("Enter your name : ")
+
+print(f"Hello {name}")
