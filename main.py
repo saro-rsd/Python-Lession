@@ -340,17 +340,25 @@
 
 #time class import and use
 
+# import time
 
-import time
+
+# myTime = int(input("Enter the time in seconds : "))
+
+# for i in range(myTime, 0, -1):
+#     seconds = i % 60
+#     minutes = int ( i / 60 )%60
+#     hours = int (i / 3600)
+#     print(f"{hours:02}:{minutes:02}:{seconds:02}")
+#     time.sleep(1)
+
+# print("Time's up!")
 
 
-myTime = int(input("Enter the time in seconds : "))
+#nested loop (outer , inner)
 
-for i in range(myTime, 0, -1):
-    seconds = i % 60
-    minutes = int ( i / 60 )%60
-    hours = int (i / 3600)
-    print(f"{hours:02}:{minutes:02}:{seconds:02}")
-    time.sleep(1)
+for x in range (3):
+    for y in range (1 , 10):
+        print(y, end="")
+    print()
 
-print("Time's up!")
