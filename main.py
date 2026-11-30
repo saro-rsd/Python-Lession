@@ -399,3 +399,24 @@
 # fruits = ("apple", "grapes", "mangoe", "pineapple", "orange") #-> orderd and unchangeble. duplicates ok. faster
 
 
+
+#Shopping cart program
+
+foods = []
+prices = []
+total = 0
+
+while True:
+    food = input("Enter a food to buy (q to quit) : ")
+    if food == "q"  or food == "Q": # food.lower() == "q" 
+        break
+    else:
+        price = float(input(f"Enter the price of a {food} : Rs. "))
+        foods.append(food)
+        prices.append(price)
+
+print("-----------Your Bill Is-----------")
+for i in range(len(foods)):
+    print(f"You buy {foods[i]:<15}  Rs.{prices[i]:.2f}")
+
+    
