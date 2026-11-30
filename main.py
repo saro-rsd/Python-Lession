@@ -227,21 +227,37 @@
 
 #indexing
 
-creadit_number = 123-456-789
+# creadit_number = 123-456-789
 
-[start : end : step]
+# [start : end : step]
 
-get by index, 
-        creadit_number[0] - first character (1) <- 0 index
-        creadit_number[:4] - 4 character (4) <- 4 index
-        creadit_number[5:9] - 5th to 9th characters (56-78) <- 5 index to 9 index
-        creadit_number[5:] - 5th to end characters (56-789) <- 5 index to end point
-        creadit_number[-1] - last index (9) <- -1 index - last index
-        creadit_number[-3] - last three index (7) <- -3 index - last to begin third index
-        creadit_number[::3] - third by third characters (1-68) <- 0 , - , 6 , 9 indexes
-
-
+# get by index, 
+#         creadit_number[0] - first character (1) <- 0 index
+#         creadit_number[:4] - 4 character (4) <- 4 index
+#         creadit_number[5:9] - 5th to 9th characters (56-78) <- 5 index to 9 index
+#         creadit_number[5:] - 5th to end characters (56-789) <- 5 index to end point
+#         creadit_number[-1] - last index (9) <- -1 index - last index
+#         creadit_number[-3] - last three index (7) <- -3 index - last to begin third index
+#         creadit_number[::3] - third by third characters (1-68) <- 0 , - , 6 , 9 indexes
 
 
-        
 
+
+
+#format specifies {value : flags}
+
+price1 = 3.14159
+price2 = -987.65
+price3 = 12.34
+
+# flags mean -> format specifies
+
+print(f"price 1 is {price1:.2f}")  # -> 3.14 //. need to begin if we specify type 2 mean rounded to 2 decimal places , f mean floating point 
+print(f"price 2 is {price2:.3f}") # -> -987.650 // add 0 to third decimal place
+print(f"price 3 is {price3:10}") # ->     12.34 // there are 10 characters since begin (add spaces to begin)
+print(f"price 3 is {price3:010}") # -> 0000012.34 // add 0 to begin and there are 10 characters
+print(f"price 3 is {price3:<10}") # -> 12.34     // spaces after number
+print(f"price 3 is {price3:>10}") # ->     12.34 // spaces before number
+print(f"price 3 is {price3:^10}") # ->  12.34   //center number
+print(f"price 3 is {price3:+}") # -> +12.34 (if it negative number -> it shows as negative -12.34)
+print(f"price 2 is {price3:,}") # -> 9,872,548,214.23
