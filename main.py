@@ -265,10 +265,43 @@
 
 #While loop
 
-name = input("Enter your name : ")
+# name = input("Enter your name : ")
 
-while name == "":
-    print("Name can not be empty")
-    name = input("Enter your name : ")
+# while name == "":
+#     print("Name can not be empty")
+#     name = input("Enter your name : ")
 
-print(f"Hello {name}")
+# print(f"Hello {name}")
+
+
+
+
+#Python compound interest calculate
+
+principal = 0
+rate = 0
+time = 0
+
+while True :
+    principal = float(input("Enter the principal ammount : "))
+    if principal <= 0:
+        print("Principal can not be less than or equal to zero")
+    else:
+        break
+
+while True:
+    rate = float(input("Enter the rate ammount : "))
+    if rate <= 0:
+        print("Rate can not be less than or equal to zero")
+    else:
+        break
+
+while True :
+    time = int(input("Enter the time in years : "))
+    if time <= 0:
+        print("Time can not be less than or equa; to zero")
+    else:
+        break
+
+total = principal * pow ((1+ rate / 100), time)
+print(f"Balance after {time} years/s: Rs.{total:.2f}")
