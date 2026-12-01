@@ -458,11 +458,61 @@
 
 #default arguments
 
-def net_price(list_price, discount=0,tax=0.05):
-    return list_price * (1 - discount) * (1 + tax)
+# def net_price(list_price, discount=0,tax=0.05):
+#     return list_price * (1 - discount) * (1 + tax)
 
 # print(net_price(100))
 
 # print(net_price(100,0.1))
 # print(  net_price(100,0.1,0))
-print(net_price(100, tax=0.1)) # -> 110.0
+# print(net_price(100, tax=0.1)) # -> 110.
+
+
+#keyword arguments
+
+# def hello(greeting, title , first , last):
+#     print(f"{greeting}, {title} {first} {last}!")
+
+# hello("Hello", title="Mr.", first="Sarosha", last="Rashmika")
+# hello("Hello", title="Mr.", last="Rashmika", first="Sarosha")
+
+#Arbitrary arguments -> args and kwargs *
+
+# def add(a,b):
+#     return a+b
+
+#print(add(5,10))
+
+# def add(*nums):
+#     total =0
+#     for num in nums:
+#         total += num
+#     return total
+
+
+# print(add(5,10,4,6,7,8,9))
+
+
+# def print_address(**kwargs):
+#     for key, value in kwargs.items():
+#         print(f"{key:10} : {value}")
+
+# print_address(city="Colombo", state="Western", country="Sri Lanka")
+
+
+def shipping_label(*args, **kwargs):
+    print("Shipping Label:")
+    print("----------------")
+    for arg in args:
+        print(arg , end=" ")
+    print()
+    print(f"{kwargs.get('street')},{kwargs.get('city')}")
+    print(f"{kwargs.get('state')},{kwargs.get('country')}")
+
+
+
+shipping_label("Mr.","Sarosha" , "Rashmika" ,"II",
+              street = "123 Main St",
+              city = "Colombo",
+              state = "Western",
+              country = "Sri Lanka")
