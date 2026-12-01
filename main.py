@@ -447,3 +447,11 @@
 # # number = random.randint(1, 6)
 # number = random.random()*100
 # print(number)
+
+#functions
+
+def happy_birthday(name):
+    print(f"Happy Birthday {name} !")
+
+happy_birthday("Sarosha")
+
