@@ -500,19 +500,28 @@
 # print_address(city="Colombo", state="Western", country="Sri Lanka")
 
 
-def shipping_label(*args, **kwargs):
-    print("Shipping Label:")
-    print("----------------")
-    for arg in args:
-        print(arg , end=" ")
-    print()
-    print(f"{kwargs.get('street')},{kwargs.get('city')}")
-    print(f"{kwargs.get('state')},{kwargs.get('country')}")
+# def shipping_label(*args, **kwargs):
+#     print("Shipping Label:")
+#     print("----------------")
+#     for arg in args:
+#         print(arg , end=" ")
+#     print()
+#     print(f"{kwargs.get('street')},{kwargs.get('city')}")
+#     print(f"{kwargs.get('state')},{kwargs.get('country')}")
 
 
 
-shipping_label("Mr.","Sarosha" , "Rashmika" ,"II",
-              street = "123 Main St",
-              city = "Colombo",
-              state = "Western",
-              country = "Sri Lanka")
+# shipping_label("Mr.","Sarosha" , "Rashmika" ,"II",
+#               street = "123 Main St",
+#               city = "Colombo",
+#               state = "Western",
+#               country = "Sri Lanka")
+
+
+
+#Iterable
+
+numbers = (1,2,3,4,5,6)
+
+for number in reversed(numbers):
+    print(number , end=" ")
