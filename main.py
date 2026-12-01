@@ -450,8 +450,19 @@
 
 #functions
 
-def happy_birthday(name):
-    print(f"Happy Birthday {name} !")
+# def happy_birthday(name):
+#     print(f"Happy Birthday {name} !")
 
-happy_birthday("Sarosha")
+# happy_birthday("Sarosha")
 
+
+#default arguments
+
+def net_price(list_price, discount=0,tax=0.05):
+    return list_price * (1 - discount) * (1 + tax)
+
+# print(net_price(100))
+
+# print(net_price(100,0.1))
+# print(  net_price(100,0.1,0))
+print(net_price(100, tax=0.1)) # -> 110.0
