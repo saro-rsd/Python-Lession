@@ -438,3 +438,12 @@
 
 # print(capitals.keys())
 
+# for key, value in capitals.items():
+#     print(f"{key} : {value}")
+
+
+# import random
+
+# # number = random.randint(1, 6)
+# number = random.random()*100
+# print(number)
