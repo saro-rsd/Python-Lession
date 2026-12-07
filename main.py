@@ -577,34 +577,74 @@
 
 #module -> import module
 
-import math 
-print(math.pi)
+# import math 
+# print(math.pi)
 
-import math as m
-print(m.pi)
+# import math as m
+# print(m.pi)
 
 #from <module> import <specific>
 
-from math import pi
-print(pi)
+# from math import pi
+# print(pi)
 
-from math import e #(if we dnk specific type)
+# from math import e #(if we dnk specific type)
 
-a,b,c,d,e = 1,2,3,4,5
+# a,b,c,d,e = 1,2,3,4,5
 
-print(e ** a)
-print(e ** b)
-print(e ** c)
-print(e ** d)
-print(e ** e)
+# print(e ** a)
+# print(e ** b)
+# print(e ** c)
+# print(e ** d)
+# print(e ** e)
 
-import math 
+# import math 
 
 
-a,b,c,d,e = 1,2,3,4,5
+# a,b,c,d,e = 1,2,3,4,5
 
-print(math.e ** a)
-print(math.e ** b)
-print(math.e ** c)
-print(math.e ** d)
-print(math.e ** e)
+# print(math.e ** a)
+# print(math.e ** b)
+# print(math.e ** c)
+# print(math.e ** d)
+# print(math.e ** e)
+
+
+#variable scope
+# scope resolution -> (LEGB) local->enclosed->global->built in
+
+def func1():
+    a =1
+    print(a)
+
+def func2():
+    b=2
+    print(b)
+
+def func1():
+    a =1
+    print(b) -> cant error
+
+def func2():
+    b=2
+    print(a) -> cant error
+
+def func1():
+    a = 1
+    print(a)
+
+def func2():
+    a = 2
+    print(a)
+
+
+def func1():
+    print(a)
+
+def func2():
+    print(b)
+
+a = 3
+
+func1() 
+func2()
