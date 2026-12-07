@@ -613,38 +613,73 @@
 #variable scope
 # scope resolution -> (LEGB) local->enclosed->global->built in
 
-def func1():
-    a =1
-    print(a)
+# def func1():
+#     a =1
+#     print(a)
 
-def func2():
-    b=2
-    print(b)
+# def func2():
+#     b=2
+#     print(b)
 
-def func1():
-    a =1
-    print(b) -> cant error
+# def func1():
+#     a =1
+#     print(b) -> cant error
 
-def func2():
-    b=2
-    print(a) -> cant error
+# def func2():
+#     b=2
+#     print(a) -> cant error
 
-def func1():
-    a = 1
-    print(a)
+# def func1():
+#     a = 1
+#     print(a)
 
-def func2():
-    a = 2
-    print(a)
+# def func2():
+#     a = 2
+#     print(a)
 
 
-def func1():
-    print(a)
+# def func1():
+#     print(a)
 
-def func2():
-    print(b)
+# def func2():
+#     print(b)
 
-a = 3
+# a = 3
 
-func1() 
-func2()
+# func1() 
+# func2()
+
+#if __name__ == __main__:
+
+#Encryption Programme
+
+import random
+import string
+
+chars = "" + string.punctuation + string.digits + string.ascii_letters
+
+chars = list(chars)
+key = chars.copy()
+
+random.shuffle(key)
+
+#Encrypt
+plain_text = input("Enter a message to encrypt : ")
+cyber_text = ""
+
+for letter in plain_text:
+    index = chars.index(letter)
+    cyber_text += key[index]
+
+print(f"Encrypted message : {cyber_text}")
+
+
+#Dencrypt
+cyber_text = input("Enter a message to dencrypt : ")
+plain_text = ""
+
+for letter in cyber_text:
+    index = key.index(letter)
+    plain_text += chars[index]
+
+print(f"Dencrypted message : {plain_text}")
