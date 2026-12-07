@@ -521,7 +521,41 @@
 
 #Iterable
 
-numbers = (1,2,3,4,5,6)
+# numbers = (1,2,3,4,5,6)
 
-for number in reversed(numbers):
-    print(number , end=" ")
+# for number in reversed(numbers):
+#     print(number , end=" ")
+
+
+#List comprehension
+#[expression for value in iterable if condition]
+
+double =[]
+for x in range (1,11):
+    double.append(x*2)
+
+
+doubles =[x * 2 for x in range (1,11)]
+print(doubles)
+
+fruits = ["apple" , "orange" , "banana"]
+fruits = [fruits.upper() for fruits in fruits]
+print(fruits)
+
+
+fruits = [fruits.upper() for fruits in ["apple" , "orange" , "banana"]]
+print(fruits)
+
+fruits = ["apple" , "orange" , "banana"]
+fruit_chars = [fruits[0] for fruits in fruits]
+print(fruit_chars)
+
+numbers = [1,2,-3,6,9,-8,-4]
+positive_numbers = [num for num in numbers if num>=0]
+print(positive_numbers)
+negative_numbers = [num for num in numbers if num<0]
+print(negative_numbers)
+
+grades = [85,42,79,90,56,61,30]
+passing_grades = [grade for grade in grades if grade >=60]
+print(passing_grades)
