@@ -563,13 +563,48 @@
 
 # match-case (swithch)
 
-def is_weekday(day):
-    match day:
-        case "Monday":
-            return True
-        case "Tuesday":
-            return True
-        case "Sunday":
-            return False
-        case _:             #(default)
-            return "It is not a day"
+# def is_weekday(day):
+#     match day:
+#         case "Monday":
+#             return True
+#         case "Tuesday":
+#             return True
+#         case "Sunday":
+#             return False
+#         case _:             #(default)
+#             return "It is not a day"
+
+
+#module -> import module
+
+import math 
+print(math.pi)
+
+import math as m
+print(m.pi)
+
+#from <module> import <specific>
+
+from math import pi
+print(pi)
+
+from math import e #(if we dnk specific type)
+
+a,b,c,d,e = 1,2,3,4,5
+
+print(e ** a)
+print(e ** b)
+print(e ** c)
+print(e ** d)
+print(e ** e)
+
+import math 
+
+
+a,b,c,d,e = 1,2,3,4,5
+
+print(math.e ** a)
+print(math.e ** b)
+print(math.e ** c)
+print(math.e ** d)
+print(math.e ** e)
