@@ -1017,74 +1017,123 @@
 #Magic methods
 #Magic methods, also known as dunder methods (short for "double underscore"), are special methods in Python that allow you to define the behavior of your objects for built-in operations. They are called "magic" because they enable you to customize how your objects interact with Python's built-in functions and operators. Magic methods are identified by their double underscores before and after the method name (e.g., __init__, __str__, __add__).
 
-class Book:
+# class Book:
 
-    def __init__ (self, title,author,num_pages):
-        self.title = title
-        self.author = author
-        self.num_pages = num_pages
+#     def __init__ (self, title,author,num_pages):
+#         self.title = title
+#         self.author = author
+#         self.num_pages = num_pages
 
-    def __str__(self):
-        return f"'{self.title}' by {self.author}"
+#     def __str__(self):
+#         return f"'{self.title}' by {self.author}"
 
-    def __eq__(self, other):
-        return self.title == other.title  and self.author == other.author
+#     def __eq__(self, other):
+#         return self.title == other.title  and self.author == other.author
 
-    def __lt__(self,other):
-        return self.num_pages < other.num_pages
+#     def __lt__(self,other):
+#         return self.num_pages < other.num_pages
 
-    def __gt__(self, other):
-        return self.num_pages > other.num_pages
+#     def __gt__(self, other):
+#         return self.num_pages > other.num_pages
 
-    def __add__(self, other):
-        return self.num_pages + other.num_pages
+#     def __add__(self, other):
+#         return self.num_pages + other.num_pages
 
-    def __contains__(self, word):
-        return word in self.title or word in self.author
+#     def __contains__(self, word):
+#         return word in self.title or word in self.author
 
-    def __getitem__(self, key):
-        if key == "title":
-            return self.title
-        elif key == "author":
-            return self.author
-        elif key == "num_pages":
-            return self.num_pages
-        else:
-            return f"Key not found"
+#     def __getitem__(self, key):
+#         if key == "title":
+#             return self.title
+#         elif key == "author":
+#             return self.author
+#         elif key == "num_pages":
+#             return self.num_pages
+#         else:
+#             return f"Key not found"
 
-book1 = Book("The Great Gatsby", "F. Scott Fitzgerald", 180)
-book2 = Book("Harry Potter and The Sorcerer's Stone", "J.K. Rowling", 309)
-book3 = Book("Harry Potter and The Sorcerer's Stone", "J.K. Rowling", 309)
-book4 = Book("Harry Potter and The Prisoner of Azkaban", "J.K. Rowling", 435)
-book5 = Book("To Kill a Mockingbird", "Harper Lee", 281)
-
-
-
-#print(book1)  # <__main__.Book object at 0x...>
-#print(book2)  # <__main__.Book object at 0x...>
-#print(book3)  # <__main__.Book object at 0x...>
-
-print(book1)  # 'The Great Gatsby' by F. Scott Fitzgerald
-print(book2)  # 'Harry Potter and The Sorcerer's Stone' by J.K. Rowling
-print(book3)  # 'Harry Potter and The Sorcerer's Stone' by J.K. Rowling
-print(book4)  # 'Harry Potter and The Prisoner of Azkaban' by J.K. Rowling
-print(book5)  # 'To Kill a Mockingbird' by Harper Lee
-
-print(book1 == book2)  # False
-print(book2 == book4)  # False
-print(book3 == book2)  # True
-
-print(book2 < book4)  # True
-print(book1 > book5)  # False
-print(book2 + book4)  # 744
-
-print("Lion" in book3)  # False
-print("Mockingbird" in book5)  # True
-
-print(book1['title'])  # Error: 'Book' object is not subscriptable
-print(book1['title'])
-print(book2['audio']) # Error: KeyError: 'Key not found'
-print(book3['author'])
-print(book5['num_pages'])
+# book1 = Book("The Great Gatsby", "F. Scott Fitzgerald", 180)
+# book2 = Book("Harry Potter and The Sorcerer's Stone", "J.K. Rowling", 309)
+# book3 = Book("Harry Potter and The Sorcerer's Stone", "J.K. Rowling", 309)
+# book4 = Book("Harry Potter and The Prisoner of Azkaban", "J.K. Rowling", 435)
+# book5 = Book("To Kill a Mockingbird", "Harper Lee", 281)
 
 
+
+# #print(book1)  # <__main__.Book object at 0x...>
+# #print(book2)  # <__main__.Book object at 0x...>
+# #print(book3)  # <__main__.Book object at 0x...>
+
+# print(book1)  # 'The Great Gatsby' by F. Scott Fitzgerald
+# print(book2)  # 'Harry Potter and The Sorcerer's Stone' by J.K. Rowling
+# print(book3)  # 'Harry Potter and The Sorcerer's Stone' by J.K. Rowling
+# print(book4)  # 'Harry Potter and The Prisoner of Azkaban' by J.K. Rowling
+# print(book5)  # 'To Kill a Mockingbird' by Harper Lee
+
+# print(book1 == book2)  # False
+# print(book2 == book4)  # False
+# print(book3 == book2)  # True
+
+# print(book2 < book4)  # True
+# print(book1 > book5)  # False
+# print(book2 + book4)  # 744
+
+# print("Lion" in book3)  # False
+# print("Mockingbird" in book5)  # True
+
+# print(book1['title'])  # Error: 'Book' object is not subscriptable
+# print(book1['title'])
+# print(book2['audio']) # Error: KeyError: 'Key not found'
+# print(book3['author'])
+# print(book5['num_pages'])
+
+
+#@property decorator
+#The @property decorator in Python is used to define a method as a property of a class. It allows you to access the method like an attribute, without needing to call it with parentheses. This is useful for creating read-only attributes or for adding logic when getting or setting an attribute's value.
+
+class Rectangle:
+    def __init__(self,width,height):
+        self._width = width
+        self._height = height
+
+    @property
+    def width(self):
+        return self._width
+
+    @property
+    def height(self):
+        return self._height
+
+    @width.setter
+    def width(self,new_width):
+        self._width = new_width
+
+    @height.setter
+    def height(self,new_height):
+        self._height = new_height
+
+    @width.deleter
+    def width(self):
+        self._width = 0
+
+    @height.deleter
+    def height(self):
+        self._height = 0
+
+
+rectangle = Rectangle(10,5)
+
+print(rectangle.width)  # 10
+print(rectangle.height)  # 5
+
+rectangle.width = 20
+rectangle.height = 10
+
+print(rectangle.width)  # 20
+print(rectangle.height)  # 10
+
+del rectangle.width
+del rectangle.height
+
+print(rectangle.width)  # 0
+print(rectangle.height)  # 0
