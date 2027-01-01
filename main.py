@@ -878,7 +878,12 @@ class Triangle(Shape):
     def area(self):
         return 0.5 * self.width * self.height
 
-shapes = [Circle(4), Square(5), Triangle(6,7)]
+class Pizza(Circle):
+    def __init__(self,topping,radius):
+        super().__init__(radius)
+        self.topping = topping
+
+shapes = [Circle(4), Square(5), Triangle(6,7), Pizza("Pepperoni", 8)]
 
 for shape in shapes:
     print(f"{shape.area()} square units")
