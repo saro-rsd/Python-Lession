@@ -1371,3 +1371,101 @@
 #         print(f"csv file '{file_path}' was created")
 # except FileExistsError:
 #     print(FileExistsError)
+
+
+#Python reading files (.txt, .json , .csv)
+
+# file_path = "C:\\AA iCET Projects\\Python Programming\\Test\\output.txt"
+
+# try:
+#     with open(file_path, "r") as file:
+#         content = file.read()
+#         print(content)
+# except FileNotFoundError:
+#     print(FileNotFoundError)
+# except PermissionError:
+#     print("You do not have permission to read that file")
+
+#JSON
+
+# import json
+
+# file_path = "C:\\AA iCET Projects\\Python Programming\\Test\\output.json"
+
+# try:
+#     with open(file_path, "r") as file:
+#         content = json.load(file)
+#         print(content)
+# except FileNotFoundError:
+#     print(FileNotFoundError)
+# except PermissionError:
+#     print("You do not have permission to read that file")
+
+# import json
+
+# file_path = "C:\\AA iCET Projects\\Python Programming\\Test\\output.json"
+
+# try:
+#     with open(file_path, "r") as file:
+#         content = json.load(file)
+#         print(content["name"]) -> Spongbob
+# except FileNotFoundError:
+#     print(FileNotFoundError)
+# except PermissionError:
+#     print("You do not have permission to read that file")
+
+
+# import json
+
+# file_path = "C:\\AA iCET Projects\\Python Programming\\Test\\output.json"
+
+# try:
+#     with open(file_path, "r") as file:
+#         content = json.load(file)
+#         print(content["age"]) -> 30
+# except FileNotFoundError:
+#     print(FileNotFoundError)
+# except PermissionError:
+#     print("You do not have permission to read that file")
+
+# import csv
+
+# file_path = "C:\\AA iCET Projects\\Python Programming\\Test\\output.csv"
+
+# try:
+#     with open(file_path, "r") as file:
+#         content = csv.reader(file)
+#         print(content) -> <_csv.reader object at 0x0000025EB171A680>
+# except FileNotFoundError:
+#     print(FileNotFoundError)
+# except PermissionError:
+#     print("You do not have permission to read that file") 
+
+# import csv
+
+# file_path = "C:\\AA iCET Projects\\Python Programming\\Test\\output.csv"
+
+# try:
+#     with open(file_path, "r") as file:
+#         content = csv.reader(file)
+#         for line in content:
+#             print(line) 
+# except FileNotFoundError:
+#     print(FileNotFoundError)
+# except PermissionError:
+#     print("You do not have permission to read that file") 
+
+
+# import csv
+
+# file_path = "C:\\AA iCET Projects\\Python Programming\\Test\\output.csv"
+
+# try:
+#     with open(file_path, "r") as file:
+#         content = csv.reader(file)
+#         for line in content:
+#             print(line[0])  -> specify the line 
+# except FileNotFoundError:
+#     print(FileNotFoundError)
+# except PermissionError:
+#     print("You do not have permission to read that file") 
