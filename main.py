@@ -708,18 +708,48 @@
 # car3.stop()
 
 
-class Student:
+# class Student:
 
-    class_year = 2024
-    university = "University of Colombo"
+#     class_year = 2024
+#     university = "University of Colombo"
 
-    def __init__(self,name, age):
+#     def __init__(self,name, age):
+#         self.name = name
+#         self.age = age
+
+# student1 = Student("Sarosha", 21)
+# student2 = Student("Rashmika", 22)
+
+# print(student1.name, student1.age , student1.class_year, student1.university)
+# print(student2.name, student2.age)
+# print(Student.class_year, Student.university)
+
+
+#Inheritance
+
+class Animal:
+    def __init__(self,name):
         self.name = name
-        self.age = age
 
-student1 = Student("Sarosha", 21)
-student2 = Student("Rashmika", 22)
+    def eat(self):
+        print(f"{self.name} is eating.")
 
-print(student1.name, student1.age , student1.class_year, student1.university)
-print(student2.name, student2.age)
-print(Student.class_year, Student.university)
+    def sleep(self):
+        print(f"{self.name} is sleeping.")
+
+class Dog(Animal):
+    pass
+
+class Cat(Animal):
+    pass
+
+class Mouse(Animal):
+    pass
+
+dog = Dog("Scooby")
+cat = Cat("Tom")
+mouse = Mouse("Jerry")
+
+print(dog.name)
+print(cat.name)
+print(mouse.name)
