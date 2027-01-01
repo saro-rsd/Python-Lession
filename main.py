@@ -1267,3 +1267,18 @@
 
 
 # Exception handling 
+
+
+try:
+    number = int(input("Enter a number : "))
+    print(1/number)
+except ZeroDivisionError:
+    print("You can't devide by zero idiot!")
+except ValueError:
+    print("Please enter only numbers!")
+except Exception:
+    print("Something went wrong!")
+finally:
+    print("Do some cleanup here")
+
+
