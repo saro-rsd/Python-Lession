@@ -980,11 +980,13 @@
 class Student:
 
     st_count = 0
+    total_gpa = 0.0
 
     def __init__(self, name, gpa):
         self.name = name
         self.gpa = gpa
         Student.st_count += 1
+        Student.total_gpa += gpa
 
     def get_info(self):
         return f"{self.name} {self.gpa}"
@@ -993,11 +995,20 @@ class Student:
     def get_count(cls):
         return f"Total number of students: {cls.st_count}"
 
+    @classmethod
+    def get_avg_gpa(cls):
+        if cls.st_count == 0:
+            return f"Average gpa : 0"
+        else:
+            return f"Average gpa : {cls.total_gpa / cls.st_count:.2f}"
+
 print(Student.get_count())  # Total number of students: 0
+print(Student.get_avg_gpa())  # Average gpa : 0
 
 student1 = Student("Sarosha", 3.5)
 student2 = Student("Rashmika", 3.8)
 student3 = Student("John", 3.2)
 
 print(Student.get_count())  # Total number of students: 3
+print(Student.get_avg_gpa())  # Average gpa : 3.5
 
