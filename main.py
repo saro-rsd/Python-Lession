@@ -727,29 +727,56 @@
 
 #Inheritance
 
-class Animal:
-    def __init__(self,name):
-        self.name = name
+# class Animal:
+#     def __init__(self,name):
+#         self.name = name
 
-    def eat(self):
-        print(f"{self.name} is eating.")
+#     def eat(self):
+#         print(f"{self.name} is eating.")
 
-    def sleep(self):
-        print(f"{self.name} is sleeping.")
+#     def sleep(self):
+#         print(f"{self.name} is sleeping.")
 
-class Dog(Animal):
+# class Dog(Animal):
+#     pass
+
+# class Cat(Animal):
+#     pass
+
+# class Mouse(Animal):
+#     pass
+
+# dog = Dog("Scooby")
+# cat = Cat("Tom")
+# mouse = Mouse("Jerry")
+
+# print(dog.name)
+# print(cat.name)
+# print(mouse.name)
+
+
+#multiple inheritance
+#multiple inheritance is a feature of object-oriented programming languages in which a class can inherit attributes and methods from more than one parent class. This allows for greater flexibility and code reuse, as a subclass can combine the functionality of multiple parent classes.
+
+
+
+class Prey:
+    def flee(self):
+        print("this animal is fleeing.")
+
+class Predator:
+    def hunt(self):
+        print("This animal is a hunting.")
+
+class Rabbit( Prey):
     pass
 
-class Cat(Animal):
+class Hawk(Predator):
     pass
 
-class Mouse(Animal):
+class Fish(Prey, Predator):
     pass
 
-dog = Dog("Scooby")
-cat = Cat("Tom")
-mouse = Mouse("Jerry")
-
-print(dog.name)
-print(cat.name)
-print(mouse.name)
+rabbit = Rabbit()
+hawk = Hawk()
+fish = Fish()
