@@ -950,27 +950,50 @@
 
 #Class methods: These methods take the class itself as the first parameter (conventionally named cls) and are defined using the @classmethod decorator. They can access and modify class attributes and are called on the class itself rather than an instance. Class methods are often used to create alternative constructors for a class.
 
-class Employee:
+# class Employee:
 
-    def __init__(self, name, position):
+#     def __init__(self, name, position):
+#         self.name = name
+#         self.position = position
+
+#     def get_info(self):
+#         return f"{self.name} is a {self.position}."
+
+#     @staticmethod
+#     def is_valid_position(position):
+#         valid_positions = ["Manager", "Engineer", "Designer", "Intern"]
+#         return position in valid_positions
+
+# employee1 = Employee("Alice", "Engineer")
+# employee2 = Employee("Bob", "Manager")
+# employee3 = Employee("Charlie", "CEO")
+
+# print(Employee.is_valid_position("Manager"))  # True
+# print(Employee.is_valid_position("CEO"))      # False
+
+# print(employee1.get_info())  # Alice is a Engineer.
+# print(employee2.get_info())  # Bob is a Manager.
+# print(employee3.get_info())  # Charlie is a CEO.
+
+
+
+class Student:
+
+    st_count = 0
+
+    def __init__(self, name, gpa):
         self.name = name
-        self.position = position
+        self.gpa = gpa
+        Student.st_count += 1
 
     def get_info(self):
-        return f"{self.name} is a {self.position}."
+        return f"{self.name} {self.gpa}"
 
-    @staticmethod
-    def is_valid_position(position):
-        valid_positions = ["Manager", "Engineer", "Designer", "Intern"]
-        return position in valid_positions
+    @classmethod
+    def get_count(cls):
+        return f"Total number of students: {cls.st_count}"
 
-employee1 = Employee("Alice", "Engineer")
-employee2 = Employee("Bob", "Manager")
-employee3 = Employee("Charlie", "CEO")
 
-print(Employee.is_valid_position("Manager"))  # True
-print(Employee.is_valid_position("CEO"))      # False
 
-print(employee1.get_info())  # Alice is a Engineer.
-print(employee2.get_info())  # Bob is a Manager.
-print(employee3.get_info())  # Charlie is a CEO.
+print(Student.get_count())  # Total number of students: 0
+
