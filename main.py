@@ -653,33 +653,53 @@
 
 #Encryption Programme
 
-import random
-import string
+# import random
+# import string
 
-chars = "" + string.punctuation + string.digits + string.ascii_letters
+# chars = "" + string.punctuation + string.digits + string.ascii_letters
 
-chars = list(chars)
-key = chars.copy()
+# chars = list(chars)
+# key = chars.copy()
 
-random.shuffle(key)
+# random.shuffle(key)
 
-#Encrypt
-plain_text = input("Enter a message to encrypt : ")
-cyber_text = ""
+# #Encrypt
+# plain_text = input("Enter a message to encrypt : ")
+# cyber_text = ""
 
-for letter in plain_text:
-    index = chars.index(letter)
-    cyber_text += key[index]
+# for letter in plain_text:
+#     index = chars.index(letter)
+#     cyber_text += key[index]
 
-print(f"Encrypted message : {cyber_text}")
+# print(f"Encrypted message : {cyber_text}")
 
 
-#Dencrypt
-cyber_text = input("Enter a message to dencrypt : ")
-plain_text = ""
+# #Dencrypt
+# cyber_text = input("Enter a message to dencrypt : ")
+# plain_text = ""
 
-for letter in cyber_text:
-    index = key.index(letter)
-    plain_text += chars[index]
+# for letter in cyber_text:
+#     index = key.index(letter)
+#     plain_text += chars[index]
 
-print(f"Dencrypted message : {plain_text}")
+# print(f"Dencrypted message : {plain_text}")
+
+
+#OOP -> Object Oriented Programe
+#Class = blueprint
+
+
+class Car:
+    def __init__(self, model,year,color,for_sale):
+        self.model = model
+        self.year = year
+        self.color = color
+        self.for_sale = for_sale
+
+car1 =  Car("Toyota", 2020, "Red", True)
+car2 =  Car("Honda", 2021, "Blue", False)
+car3 =  Car("Nissan", 2022, "Black", True)
+
+print(f"Car1 : {car1.model} , {car1.year} , {car1.color}, {car1.for_sale}")
+print(f"Car2 : {car2.model} , {car2.year} , {car2.color}, {car2.for_sale}")
+print(f"Car3 : {car3.model} , {car3.year} , {car3.color}, {car3.for_sale}")
