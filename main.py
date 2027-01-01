@@ -1285,11 +1285,15 @@
 
 # Python file detection
 
-import os #-> operating system
+# import os #-> operating system
 
-file_path = "stuf/test.txt"
+# file_path = "C:\\AA iCET Projects\\Python Programming\\Test"
 
-if os.path.exists(file_path):
-    print(f"The location '{file_path}' exists.")
-else:
-    print("That file doesn't exist")
+# if os.path.exists(file_path):
+#     print(f"The location '{file_path}' exists.")
+#     if os.path.isfile(file_path):
+#         print("This is a file")
+#     elif os.path.isdir(file_path):
+#         print("this is a folder")
+# else:
+#     print("That file doesn't exist")
