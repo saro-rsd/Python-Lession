@@ -1091,49 +1091,125 @@
 #@property decorator
 #The @property decorator in Python is used to define a method as a property of a class. It allows you to access the method like an attribute, without needing to call it with parentheses. This is useful for creating read-only attributes or for adding logic when getting or setting an attribute's value.
 
-class Rectangle:
-    def __init__(self,width,height):
-        self._width = width
-        self._height = height
+# class Rectangle:
+#     def __init__(self,width,height):
+#         self._width = width
+#         self._height = height
 
-    @property
-    def width(self):
-        return self._width
+#     @property
+#     def width(self):
+#         return self._width
 
-    @property
-    def height(self):
-        return self._height
+#     @property
+#     def height(self):
+#         return self._height
 
-    @width.setter
-    def width(self,new_width):
-        self._width = new_width
+#     @width.setter
+#     def width(self,new_width):
+#         self._width = new_width
 
-    @height.setter
-    def height(self,new_height):
-        self._height = new_height
+#     @height.setter
+#     def height(self,new_height):
+#         self._height = new_height
 
-    @width.deleter
-    def width(self):
-        self._width = 0
+#     @width.deleter
+#     def width(self):
+#         self._width = 0
 
-    @height.deleter
-    def height(self):
-        self._height = 0
+#     @height.deleter
+#     def height(self):
+#         self._height = 0
 
 
-rectangle = Rectangle(10,5)
+# rectangle = Rectangle(10,5)
 
-print(rectangle.width)  # 10
-print(rectangle.height)  # 5
+# print(rectangle.width)  # 10
+# print(rectangle.height)  # 5
 
-rectangle.width = 20
-rectangle.height = 10
+# rectangle.width = 20
+# rectangle.height = 10
 
-print(rectangle.width)  # 20
-print(rectangle.height)  # 10
+# print(rectangle.width)  # 20
+# print(rectangle.height)  # 10
 
-del rectangle.width
-del rectangle.height
+# del rectangle.width
+# del rectangle.height
 
-print(rectangle.width)  # 0
-print(rectangle.height)  # 0
+# print(rectangle.width)  # 0
+# print(rectangle.height)  # 0
+
+
+
+#Decorator 
+
+# def add_sprinkles(func):
+#     def wrapper():
+#         func()
+#     return wrapper
+
+# def get_ice_cream():
+#     print("Here is your ice - cream")
+
+# get_ice_cream()
+
+
+# def add_sprinkles(func):
+#     def wrapper():
+#         print("You add sprinkles")
+#         func()
+#     return wrapper
+
+# @add_sprinkles # decorator function
+# def get_ice_cream():
+#     print("Here is your ice - cream")
+
+# get_ice_cream()
+
+# def add_sprinkles(func):
+#         print("You add sprinkles")
+#         func()
+
+# @add_sprinkles # decorator function
+# def get_ice_cream():
+#     print("Here is your ice - cream")
+
+
+# def add_sprinkles(func):
+#     def wrapper():
+#         print("You add sprinkles")
+#         func()
+#     return wrapper
+
+# def add_fudge(func):
+#     def wrapper():
+#         print("You add fudge")
+#         func();
+#     return wrapper
+
+# @add_sprinkles # decorator function
+# @add_fudge
+# def get_ice_cream():
+#     print("Here is your ice - cream")
+
+# get_ice_cream()
+
+
+
+def add_sprinkles(func):
+    def wrapper(*args,**kwargs):
+        print("You add sprinkles")
+        func(*args,**kwargs)
+    return wrapper
+
+def add_fudge(func):
+    def wrapper(*args,**kwargs):
+        print("You add fudge")
+        func(*args,**kwargs);
+    return wrapper
+
+@add_sprinkles # decorator function
+@add_fudge
+def get_ice_cream(flavour):
+    print(f"Here is your {flavour} ice - cream")
+
+get_ice_cream("vanila")
