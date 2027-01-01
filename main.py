@@ -689,20 +689,37 @@
 #Class = blueprint
 
 
-from car import Car
+# from car import Car
 
-car1 =  Car("Toyota", 2020, "Red", True)
-car2 =  Car("Honda", 2021, "Blue", False)
-car3 =  Car("Nissan", 2022, "Black", True)
+# car1 =  Car("Toyota", 2020, "Red", True)
+# car2 =  Car("Honda", 2021, "Blue", False)
+# car3 =  Car("Nissan", 2022, "Black", True)
 
 # print(f"Car1 : {car1.model} , {car1.year} , {car1.color}, {car1.for_sale}")
 # print(f"Car2 : {car2.model} , {car2.year} , {car2.color}, {car2.for_sale}")
 # print(f"Car3 : {car3.model} , {car3.year} , {car3.color}, {car3.for_sale}")
 
-car1.drive()
-car2.drive()
-car3.drive()
+# car1.drive()
+# car2.drive()
+# car3.drive()
 
-car1.stop()
-car2.stop()
-car3.stop()
+# car1.stop()
+# car2.stop()
+# car3.stop()
+
+
+class Student:
+
+    class_year = 2024
+    university = "University of Colombo"
+
+    def __init__(self,name, age):
+        self.name = name
+        self.age = age
+
+student1 = Student("Sarosha", 21)
+student2 = Student("Rashmika", 22)
+
+print(student1.name, student1.age , student1.class_year, student1.university)
+print(student2.name, student2.age)
+print(Student.class_year, Student.university)
