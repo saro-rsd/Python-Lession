@@ -758,15 +758,23 @@
 #multiple inheritance
 #multiple inheritance is a feature of object-oriented programming languages in which a class can inherit attributes and methods from more than one parent class. This allows for greater flexibility and code reuse, as a subclass can combine the functionality of multiple parent classes.
 
+class Animal:
+    def __init__(self,name):
+        self.name = name
 
+    def eat(self):
+        print(f"{self.name} is eating.")
 
-class Prey:
+    def sleep(self):
+        print(f"{self.name} is sleeping.")
+
+class Prey (Animal):
     def flee(self):
-        print("this animal is fleeing.")
+        print(f"{self.name} is fleeing.")
 
-class Predator:
+class Predator (Animal):
     def hunt(self):
-        print("This animal is a hunting.")
+        print(f"{self.name} is a hunting.")
 
 class Rabbit( Prey):
     pass
@@ -777,6 +785,6 @@ class Hawk(Predator):
 class Fish(Prey, Predator):
     pass
 
-rabbit = Rabbit()
-hawk = Hawk()
-fish = Fish()
+rabbit = Rabbit("Bugs")
+hawk = Hawk("Swoop")
+fish = Fish("Nemo")
