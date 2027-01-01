@@ -894,24 +894,24 @@
 #Duck typing
 #Duck typing is a concept in Python where the type or class of an object is less important than the methods it defines. If an object has the required methods and attributes, it can be used in any context where that type of object is expected, regardless of its actual class.
 
-class Animal:
-    alive = True
+# class Animal:
+#     alive = True
 
-class Dog(Animal):
-    def speak(self):
-        print("Woof!")
+# class Dog(Animal):
+#     def speak(self):
+#         print("Woof!")
         
-class Cat(Animal):
-    def speak(self):
-        print("Meow!")
+# class Cat(Animal):
+#     def speak(self):
+#         print("Meow!")
 
-class Car:
-    alive = False
+# class Car:
+#     alive = False
 
-    def speak(self):
-        print("Beep beep!")
+#     def speak(self):
+#         print("Beep beep!")
 
-animals = [Dog(), Cat(), Car()]
+# animals = [Dog(), Cat(), Car()]
 
 # for animal in animals:
 #     animal.speak()  # This will raise an AttributeError for the Car object
@@ -933,6 +933,20 @@ animals = [Dog(), Cat(), Car()]
 # AttributeError: 'Car' object has no attribute 'speak'
 
 
-for animal in animals:
-    animal.speak() 
-    print(animal.alive)  
+# for animal in animals:
+#     animal.speak() 
+#     print(animal.alive)  
+
+
+
+
+
+#Static methods and class methods
+#Static methods and class methods are two types of methods in Python that are associated with a class rather than an instance of the class. They are defined using decorators and serve different purposes.
+
+#Instance methods: These are the most common type of methods in Python classes. They take self as the first parameter, which refers to the instance of the class. Instance methods can access and modify instance attributes and are called on instances of the class.
+
+#Static methods: These methods do not take self as the first parameter and are defined using the @staticmethod decorator. They cannot access or modify instance attributes, and they are called on the class itself rather than an instance. Static methods are used for utility functions that don't require access to instance data.
+
+#Class methods: These methods take the class itself as the first parameter (conventionally named cls) and are defined using the @classmethod decorator. They can access and modify class attributes and are called on the class itself rather than an instance. Class methods are often used to create alternative constructors for a class.
+
