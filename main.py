@@ -796,50 +796,89 @@
 #super() function
 #super() function is a built-in function in Python that allows you to call methods from a parent class in a child class. It is commonly used in object-oriented programming to access and extend the functionality of a parent class.
 
-class Shape:
-    def __init__(self,color,is_filled):
-        self.color = color
-        self.is_filled = is_filled
+# class Shape:
+#     def __init__(self,color,is_filled):
+#         self.color = color
+#         self.is_filled = is_filled
 
-    def desc(self):
-        print(f"This is a {self.color} shape and it is {'filled' if self.is_filled else 'not filled'}.")
+#     def desc(self):
+#         print(f"This is a {self.color} shape and it is {'filled' if self.is_filled else 'not filled'}.")
     
+
+# class Circle(Shape):
+#     def __init__(self,color,is_filled,radius):
+#         super().__init__(color ,is_filled)
+#         self.radius = radius
+
+#     def desc(self):
+#         print(f"It is a circle with an area of {3.14 * self.radius * self.radius} square units.")
+#         super().desc()
+
+# class Square(Shape):
+#     def __init__(self,color,is_filled,width):
+#         super().__init__(color ,is_filled)
+#         self.width = width
+    
+#     def desc(self):
+#         super().desc()
+#         print(f"It is a square with an area of {self.width * self.width} square units.")
+
+# class Triangle(Shape):
+#     def __init__(self,color,is_filled,width,height):
+#         super().__init__(color ,is_filled)
+#         self.width = width
+#         self.height = height
+
+#     def desc(self):
+#         print(f"It is a triangle with an area of {0.5 * self.width * self.height} square units.")
+
+
+# circle = Circle(color="Red", is_filled=True, radius=5)
+# square = Square(color="Blue", is_filled=False, width=10)
+# triangle = Triangle(color="Green", is_filled=True, width=8, height=6)
+
+# circle.desc()
+# square.desc()
+# triangle.desc()
+
+# print(f"Circle color: {circle.color}, Filled: {circle.is_filled}")
+# print(f"Square color: {square.color}, Filled: {square.is_filled}")
+
+
+#Polymorphism
+#Polymorphism is a concept in object-oriented programming that allows objects of different classes to be treated as objects of a common superclass. It enables the same method or function to behave differently based on the object that invokes it. In Python, polymorphism can be achieved through method overriding and duck typing.
+
+from abc import ABC , abstractmethod
+
+class Shape:
+
+    @abstractmethod
+    def area(self):
+        pass
 
 class Circle(Shape):
-    def __init__(self,color,is_filled,radius):
-        super().__init__(color ,is_filled)
+    def __init__(self, radius):
         self.radius = radius
 
-    def desc(self):
-        print(f"It is a circle with an area of {3.14 * self.radius * self.radius} square units.")
-        super().desc()
+    def area(self):
+        return 3.14 * self.radius ** 2
 
 class Square(Shape):
-    def __init__(self,color,is_filled,width):
-        super().__init__(color ,is_filled)
+    def __init__(self,width):
         self.width = width
-    
-    def desc(self):
-        super().desc()
-        print(f"It is a square with an area of {self.width * self.width} square units.")
+
+    def area(self):
+        return self.width ** 2
 
 class Triangle(Shape):
-    def __init__(self,color,is_filled,width,height):
-        super().__init__(color ,is_filled)
+    def __init__(self,width,height):
         self.width = width
         self.height = height
 
-    def desc(self):
-        print(f"It is a triangle with an area of {0.5 * self.width * self.height} square units.")
+    def area(self):
+        return 0.5 * self.width * self.height
 
+shapes = [Circle(4), Square(5), Triangle(6,7)]
 
-circle = Circle(color="Red", is_filled=True, radius=5)
-square = Square(color="Blue", is_filled=False, width=10)
-triangle = Triangle(color="Green", is_filled=True, width=8, height=6)
-
-circle.desc()
-square.desc()
-triangle.desc()
-
-print(f"Circle color: {circle.color}, Filled: {circle.is_filled}")
-print(f"Square color: {square.color}, Filled: {square.is_filled}")
+for shape in shapes:
+    print(f"{shape.area()} square units")
