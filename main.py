@@ -1245,3 +1245,20 @@
 # ----output------
 # You add sprinkles
 # None
+
+
+# from functools import wraps
+
+# def add_sprinkles(func):
+#     @wraps(func)  # original function eke nama thiyagannawa
+#     def wrapper(*args, **kwargs):
+#         print("You add sprinkles")
+#         return func(*args, **kwargs)
+#     return wrapper
+
+# @add_sprinkles
+# def get_ice_cream(flavour):
+#     return f"{flavour} ice cream"
+
+# result = get_ice_cream("vanila")
+# print(result) -> You add sprinkles , vanila ice cream
