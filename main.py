@@ -689,17 +689,15 @@
 #Class = blueprint
 
 
-class Car:
-    def __init__(self, model,year,color,for_sale):
-        self.model = model
-        self.year = year
-        self.color = color
-        self.for_sale = for_sale
+from car import Car
 
 car1 =  Car("Toyota", 2020, "Red", True)
 car2 =  Car("Honda", 2021, "Blue", False)
 car3 =  Car("Nissan", 2022, "Black", True)
 
-print(f"Car1 : {car1.model} , {car1.year} , {car1.color}, {car1.for_sale}")
-print(f"Car2 : {car2.model} , {car2.year} , {car2.color}, {car2.for_sale}")
-print(f"Car3 : {car3.model} , {car3.year} , {car3.color}, {car3.for_sale}")
+# print(f"Car1 : {car1.model} , {car1.year} , {car1.color}, {car1.for_sale}")
+# print(f"Car2 : {car2.model} , {car2.year} , {car2.color}, {car2.for_sale}")
+# print(f"Car3 : {car3.model} , {car3.year} , {car3.color}, {car3.for_sale}")
+
+car1.drive()
+car2.stop()
