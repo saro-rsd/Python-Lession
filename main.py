@@ -758,36 +758,71 @@
 #multiple inheritance
 #multiple inheritance is a feature of object-oriented programming languages in which a class can inherit attributes and methods from more than one parent class. This allows for greater flexibility and code reuse, as a subclass can combine the functionality of multiple parent classes.
 
-class Animal:
-    def __init__(self,name):
-        self.name = name
+# class Animal:
+#     def __init__(self,name):
+#         self.name = name
 
-    def eat(self):
-        print(f"{self.name} is eating.")
+#     def eat(self):
+#         print(f"{self.name} is eating.")
 
-    def sleep(self):
-        print(f"{self.name} is sleeping.")
+#     def sleep(self):
+#         print(f"{self.name} is sleeping.")
 
-class Prey (Animal):
-    def flee(self):
-        print(f"{self.name} is fleeing.")
+# class Prey (Animal):
+#     def flee(self):
+#         print(f"{self.name} is fleeing.")
 
-class Predator (Animal):
-    def hunt(self):
-        print(f"{self.name} is a hunting.")
+# class Predator (Animal):
+#     def hunt(self):
+#         print(f"{self.name} is a hunting.")
 
-class Rabbit( Prey):
-    pass
+# class Rabbit( Prey):
+#     pass
 
-class Hawk(Predator):
-    pass
+# class Hawk(Predator):
+#     pass
 
-class Fish(Prey, Predator):
-    pass
+# class Fish(Prey, Predator):
+#     pass
 
-rabbit = Rabbit("Bugs")
-hawk = Hawk("Swoop")
-fish = Fish("Nemo")
+# rabbit = Rabbit("Bugs")
+# hawk = Hawk("Swoop")
+# fish = Fish("Nemo")
 
-rabbit.eat()
-hawk.hunt()
+# rabbit.eat()
+# hawk.hunt()
+
+
+#super() function
+#super() function is a built-in function in Python that allows you to call methods from a parent class in a child class. It is commonly used in object-oriented programming to access and extend the functionality of a parent class.
+
+class Shape:
+    def __init__(self,color,is_filled):
+        self.color = color
+        self.is_filled = is_filled
+
+class Circle(Shape):
+    def __init__(self,color,is_filled,radius):
+        super().__init__(color ,is_filled)
+        self.radius = radius
+
+class Square(Shape):
+    def __init__(self,color,is_filled,width):
+        super().__init__(color ,is_filled)
+        self.width = width
+
+class Triangle(Shape):
+    def __init__(self,color,is_filled,width,height):
+        super().__init__(color ,is_filled)
+        self.width = width
+        self.height = height
+
+
+circle = Circle(color="Red", is_filled=True, radius=5)
+square = Square(color="Blue", is_filled=False, width=10)
+triangle = Triangle(color="Green", is_filled=True, width=8, height=6)
+
+print(f"Circle: Color={circle.color}, Filled={circle.is_filled}, Radius={circle.radius}")
+print(f"Square: Color={square.color}, Filled={square.is_filled}, Width={square.width}")
+print(f"Triangle: Color={triangle.color}, Filled={triangle.is_filled}, Width={triangle.width}, Height={triangle.height}")
+
