@@ -1297,3 +1297,77 @@
 #         print("this is a folder")
 # else:
 #     print("That file doesn't exist")
+
+
+#Python writing files (.txt, .json, .csv)
+
+# txt_data = "I like programming"
+
+# file_path = "output.txt"
+
+# with -> with is a statement . its used to  wrap a block of code execute.if we open a file , the with statement will also close that file when we done with it. So , we dont need to manually close.
+
+# open(file_path, "w") -> The open function will return file object . first parameter  is file path. second parameter is mode.
+# w -> write
+# x -> write (if the file does not exist. if it already does exist, we will receive an error)
+# a -> append 
+# r -> read
+# as ... ->  to give a name to file object
+
+
+# with open(file_path, "w") as file:
+#     file.write(txt_data)
+#     print(f"txt file '{file_path}' was created")
+
+# employees = ["Eugene", "Squidward" , "Spongebob" , "Patrick"]
+# file_path = "C:\\AA iCET Projects\\Python Programming\\Test\\output.txt" 
+
+# try:
+#     with open (file_path,"a") as file:
+#         for employee in employees:
+#             file.write(employee+" ")
+#         print(f"txt file '{file_path}' was created")
+# except FileExistsError:
+#     print(FileExistsError)
+
+
+
+# JSON file
+
+# import json
+
+# employee = {
+#     "name" : "Spongebob",
+#     "age" : 30,
+#     "job" : "cook"
+# } 
+# file_path = "C:\\AA iCET Projects\\Python Programming\\Test\\output.json" 
+
+# try:
+#     with open (file_path,"w") as file:
+#         json.dump(employee, file, indent=4)
+#         print(f"json file '{file_path}' was created")
+# except FileExistsError:
+#     print(FileExistsError)
+
+
+# CSV file  
+
+# import json
+# import csv
+
+# employees = [["Name","Age","Job"],
+#              ["Spongebob", 30, "Cook"],
+#              ["Patrick", 37, "Unemployed"],
+#              ["Sandy", 27 , "Scientist"]]
+
+# file_path = "C:\\AA iCET Projects\\Python Programming\\Test\\output.csv" 
+
+# try:
+#     with open (file_path,"w",newline="") as file:
+#         writer = csv.writer(file)
+#         for row in employees:
+#             writer.writerow(row)
+#         print(f"csv file '{file_path}' was created")
+# except FileExistsError:
+#     print(FileExistsError)
