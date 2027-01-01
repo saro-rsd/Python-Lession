@@ -1262,3 +1262,8 @@
 
 # result = get_ice_cream("vanila")
 # print(result) -> You add sprinkles , vanila ice cream
+
+
+
+
+# Exception handling 
