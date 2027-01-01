@@ -993,7 +993,11 @@ class Student:
     def get_count(cls):
         return f"Total number of students: {cls.st_count}"
 
-
-
 print(Student.get_count())  # Total number of students: 0
+
+student1 = Student("Sarosha", 3.5)
+student2 = Student("Rashmika", 3.8)
+student3 = Student("John", 3.2)
+
+print(Student.get_count())  # Total number of students: 3
 
