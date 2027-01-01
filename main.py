@@ -977,38 +977,90 @@
 
 
 
-class Student:
+# class Student:
 
-    st_count = 0
-    total_gpa = 0.0
+#     st_count = 0
+#     total_gpa = 0.0
 
-    def __init__(self, name, gpa):
-        self.name = name
-        self.gpa = gpa
-        Student.st_count += 1
-        Student.total_gpa += gpa
+#     def __init__(self, name, gpa):
+#         self.name = name
+#         self.gpa = gpa
+#         Student.st_count += 1
+#         Student.total_gpa += gpa
 
-    def get_info(self):
-        return f"{self.name} {self.gpa}"
+#     def get_info(self):
+#         return f"{self.name} {self.gpa}"
 
-    @classmethod
-    def get_count(cls):
-        return f"Total number of students: {cls.st_count}"
+#     @classmethod
+#     def get_count(cls):
+#         return f"Total number of students: {cls.st_count}"
 
-    @classmethod
-    def get_avg_gpa(cls):
-        if cls.st_count == 0:
-            return f"Average gpa : 0"
-        else:
-            return f"Average gpa : {cls.total_gpa / cls.st_count:.2f}"
+#     @classmethod
+#     def get_avg_gpa(cls):
+#         if cls.st_count == 0:
+#             return f"Average gpa : 0"
+#         else:
+#             return f"Average gpa : {cls.total_gpa / cls.st_count:.2f}"
 
-print(Student.get_count())  # Total number of students: 0
-print(Student.get_avg_gpa())  # Average gpa : 0
+# print(Student.get_count())  # Total number of students: 0
+# print(Student.get_avg_gpa())  # Average gpa : 0
 
-student1 = Student("Sarosha", 3.5)
-student2 = Student("Rashmika", 3.8)
-student3 = Student("John", 3.2)
+# student1 = Student("Sarosha", 3.5)
+# student2 = Student("Rashmika", 3.8)
+# student3 = Student("John", 3.2)
 
-print(Student.get_count())  # Total number of students: 3
-print(Student.get_avg_gpa())  # Average gpa : 3.5
+# print(Student.get_count())  # Total number of students: 3
+# print(Student.get_avg_gpa())  # Average gpa : 3.5
 
+
+
+#Magic methods
+#Magic methods, also known as dunder methods (short for "double underscore"), are special methods in Python that allow you to define the behavior of your objects for built-in operations. They are called "magic" because they enable you to customize how your objects interact with Python's built-in functions and operators. Magic methods are identified by their double underscores before and after the method name (e.g., __init__, __str__, __add__).
+
+class Book:
+
+    def __init__ (self, title,author,num_pages):
+        self.title = title
+        self.author = author
+        self.num_pages = num_pages
+
+    def __str__(self):
+        return f"'{self.title}' by {self.author}"
+
+    def __eq__(self, other):
+        return self.title == other.title  and self.author == other.author
+
+    def __lt__(self,other):
+        return self.num_pages < other.num_pages
+
+    def __gt__(self, other):
+        return self.num_pages > other.num_pages
+
+    def __add__(self, other):
+        return self.num_pages + other.num_pages
+
+book1 = Book("The Great Gatsby", "F. Scott Fitzgerald", 180)
+book2 = Book("Harry Potter and The Sorcerer's Stone", "J.K. Rowling", 309)
+book3 = Book("Harry Potter and The Sorcerer's Stone", "J.K. Rowling", 309)
+book4 = Book("Harry Potter and The Prisoner of Azkaban", "J.K. Rowling", 435)
+book5 = Book("To Kill a Mockingbird", "Harper Lee", 281)
+
+
+
+#print(book1)  # <__main__.Book object at 0x...>
+#print(book2)  # <__main__.Book object at 0x...>
+#print(book3)  # <__main__.Book object at 0x...>
+
+print(book1)  # 'The Great Gatsby' by F. Scott Fitzgerald
+print(book2)  # 'Harry Potter and The Sorcerer's Stone' by J.K. Rowling
+print(book3)  # 'Harry Potter and The Sorcerer's Stone' by J.K. Rowling
+print(book4)  # 'Harry Potter and The Prisoner of Azkaban' by J.K. Rowling
+print(book5)  # 'To Kill a Mockingbird' by Harper Lee
+
+print(book1 == book2)  # False
+print(book2 == book4)  # False
+print(book3 == book2)  # True
+
+print(book2 < book4)  # True
+print(book1 > book5)  # False
+print(book2 + book4)  # 744
