@@ -1039,6 +1039,19 @@ class Book:
     def __add__(self, other):
         return self.num_pages + other.num_pages
 
+    def __contains__(self, word):
+        return word in self.title or word in self.author
+
+    def __getitem__(self, key):
+        if key == "title":
+            return self.title
+        elif key == "author":
+            return self.author
+        elif key == "num_pages":
+            return self.num_pages
+        else:
+            return f"Key not found"
+
 book1 = Book("The Great Gatsby", "F. Scott Fitzgerald", 180)
 book2 = Book("Harry Potter and The Sorcerer's Stone", "J.K. Rowling", 309)
 book3 = Book("Harry Potter and The Sorcerer's Stone", "J.K. Rowling", 309)
@@ -1064,3 +1077,14 @@ print(book3 == book2)  # True
 print(book2 < book4)  # True
 print(book1 > book5)  # False
 print(book2 + book4)  # 744
+
+print("Lion" in book3)  # False
+print("Mockingbird" in book5)  # True
+
+print(book1['title'])  # Error: 'Book' object is not subscriptable
+print(book1['title'])
+print(book2['audio']) # Error: KeyError: 'Key not found'
+print(book3['author'])
+print(book5['num_pages'])
+
+
