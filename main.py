@@ -788,3 +788,6 @@ class Fish(Prey, Predator):
 rabbit = Rabbit("Bugs")
 hawk = Hawk("Swoop")
 fish = Fish("Nemo")
+
+rabbit.eat()
+hawk.hunt()
