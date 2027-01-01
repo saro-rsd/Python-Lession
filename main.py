@@ -1153,6 +1153,8 @@
 # get_ice_cream()
 
 
+
+
 # def add_sprinkles(func):
 #     def wrapper():
 #         print("You add sprinkles")
@@ -1165,6 +1167,9 @@
 
 # get_ice_cream()
 
+
+
+
 # def add_sprinkles(func):
 #         print("You add sprinkles")
 #         func()
@@ -1172,6 +1177,9 @@
 # @add_sprinkles # decorator function
 # def get_ice_cream():
 #     print("Here is your ice - cream")
+
+
+
 
 
 # def add_sprinkles(func):
@@ -1195,21 +1203,45 @@
 
 
 
-def add_sprinkles(func):
-    def wrapper(*args,**kwargs):
-        print("You add sprinkles")
-        func(*args,**kwargs)
-    return wrapper
 
-def add_fudge(func):
-    def wrapper(*args,**kwargs):
-        print("You add fudge")
-        func(*args,**kwargs);
-    return wrapper
 
-@add_sprinkles # decorator function
-@add_fudge
-def get_ice_cream(flavour):
-    print(f"Here is your {flavour} ice - cream")
+# def add_sprinkles(func):
+#     def wrapper(*args,**kwargs):
+#         print("You add sprinkles")
+#         func(*args,**kwargs)
+#     return wrapper
 
-get_ice_cream("vanila")
+# def add_fudge(func):
+#     def wrapper(*args,**kwargs):
+#         print("You add fudge")
+#         func(*args,**kwargs);
+#     return wrapper
+
+# @add_sprinkles # decorator function
+# @add_fudge
+# def get_ice_cream(flavour):
+#     print(f"Here is your {flavour} ice - cream")
+
+# get_ice_cream("vanila")
+
+
+
+
+
+# def add_sprinkles(func):
+#     def wrapper(*args, **kwargs):
+#         print("You add sprinkles")
+#         func(*args, **kwargs)        # return naha
+#     return wrapper
+
+# @add_sprinkles
+# def get_ice_cream(flavour):
+#     return f"{flavour} ice cream"
+
+# result = get_ice_cream("vanila")
+# print(result)
+
+
+# ----output------
+# You add sprinkles
+# None
