@@ -848,42 +848,91 @@
 #Polymorphism
 #Polymorphism is a concept in object-oriented programming that allows objects of different classes to be treated as objects of a common superclass. It enables the same method or function to behave differently based on the object that invokes it. In Python, polymorphism can be achieved through method overriding and duck typing.
 
-from abc import ABC , abstractmethod
+#Inheritance and method overriding
 
-class Shape:
+# from abc import ABC , abstractmethod
 
-    @abstractmethod
-    def area(self):
-        pass
+# class Shape:
 
-class Circle(Shape):
-    def __init__(self, radius):
-        self.radius = radius
+#     @abstractmethod
+#     def area(self):
+#         pass
 
-    def area(self):
-        return 3.14 * self.radius ** 2
+# class Circle(Shape):
+#     def __init__(self, radius):
+#         self.radius = radius
 
-class Square(Shape):
-    def __init__(self,width):
-        self.width = width
+#     def area(self):
+#         return 3.14 * self.radius ** 2
 
-    def area(self):
-        return self.width ** 2
+# class Square(Shape):
+#     def __init__(self,width):
+#         self.width = width
 
-class Triangle(Shape):
-    def __init__(self,width,height):
-        self.width = width
-        self.height = height
+#     def area(self):
+#         return self.width ** 2
 
-    def area(self):
-        return 0.5 * self.width * self.height
+# class Triangle(Shape):
+#     def __init__(self,width,height):
+#         self.width = width
+#         self.height = height
 
-class Pizza(Circle):
-    def __init__(self,topping,radius):
-        super().__init__(radius)
-        self.topping = topping
+#     def area(self):
+#         return 0.5 * self.width * self.height
 
-shapes = [Circle(4), Square(5), Triangle(6,7), Pizza("Pepperoni", 8)]
+# class Pizza(Circle):
+#     def __init__(self,topping,radius):
+#         super().__init__(radius)
+#         self.topping = topping
 
-for shape in shapes:
-    print(f"{shape.area()} square units")
+# shapes = [Circle(4), Square(5), Triangle(6,7), Pizza("Pepperoni", 8)]
+
+# for shape in shapes:
+#     print(f"{shape.area()} square units")
+
+
+#Duck typing
+#Duck typing is a concept in Python where the type or class of an object is less important than the methods it defines. If an object has the required methods and attributes, it can be used in any context where that type of object is expected, regardless of its actual class.
+
+class Animal:
+    alive = True
+
+class Dog(Animal):
+    def speak(self):
+        print("Woof!")
+        
+class Cat(Animal):
+    def speak(self):
+        print("Meow!")
+
+class Car:
+    alive = False
+
+    def speak(self):
+        print("Beep beep!")
+
+animals = [Dog(), Cat(), Car()]
+
+# for animal in animals:
+#     animal.speak()  # This will raise an AttributeError for the Car object
+
+#     Traceback (most recent call last):
+#   File "c:\AA iCET Projects\Python Programming\Training\main.py", line 915, in <module>
+#     animal.speak()  # This will raise an AttributeError for the Car object
+#     ^^^^^^^^^^^^
+# AttributeError: 'Car' object has no attribute 'speak'
+
+# for animal in animals:
+#     animal.speak()
+#     print(animal.alive) # This will raise an AttributeError for the Car object
+ 
+#     Traceback (most recent call last):
+#   File "c:\AA iCET Projects\Python Programming\Training\main.py", line 915, in <module>
+#     animal.speak()  # This will raise an AttributeError for the Car object
+#     ^^^^^^^^^^^^
+# AttributeError: 'Car' object has no attribute 'speak'
+
+
+for animal in animals:
+    animal.speak() 
+    print(animal.alive)  
