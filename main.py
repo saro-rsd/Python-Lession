@@ -1269,16 +1269,27 @@
 # Exception handling 
 
 
-try:
-    number = int(input("Enter a number : "))
-    print(1/number)
-except ZeroDivisionError:
-    print("You can't devide by zero idiot!")
-except ValueError:
-    print("Please enter only numbers!")
-except Exception:
-    print("Something went wrong!")
-finally:
-    print("Do some cleanup here")
+# try:
+#     number = int(input("Enter a number : "))
+#     print(1/number)
+# except ZeroDivisionError:
+#     print("You can't devide by zero idiot!")
+# except ValueError:
+#     print("Please enter only numbers!")
+# except Exception:
+#     print("Something went wrong!")
+# finally:
+#     print("Do some cleanup here")
 
 
+
+# Python file detection
+
+import os #-> operating system
+
+file_path = "stuf/test.txt"
+
+if os.path.exists(file_path):
+    print(f"The location '{file_path}' exists.")
+else:
+    print("That file doesn't exist")
